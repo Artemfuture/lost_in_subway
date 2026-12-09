@@ -1,0 +1,48 @@
+name: checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build
+      - run: npx astryx doctor --built dist/passenger
+      - run: npx astryx doctor --built dist/staff
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh prepare.sh
+      - name: PostgreSQL migrations and tests
+        run: |
+          docker compose run --rm --no-deps api python check_migrations.py
+          docker compose run --rm --no-deps api pytest -q
+          docker compose run --rm --no-deps api ruff check app tests alembic check_migrations.py
+          docker compose run --rm --no-deps api ruff format --check app tests alembic check_migrations.py
+      - name: HTTP and real hybrid pipeline
+        run: python3 scripts/smoke.py
+      - name: Browser regressions and two-client flow
+        run: |
+          python3 -m pip install -r scripts/requirements-browser.txt
+          python3 -m playwright install --with-deps chromium
+          BROWSER_CHANNEL=chromium python3 scripts/review_regressions.py
+          python3 scripts/browser_smoke.py --channel chromium
+      - name: Logs on failure
+        if: failure()
+        run: docker compose logs --tail=100
+      - name: Stop ephemeral CI environment
+        if: always()
+        run: docker compose down

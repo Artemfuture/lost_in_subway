@@ -1,0 +1,96 @@
+{
+  "synthetic": true,
+  "note": "Авторские сценарии, не независимая оценка реальных данных. Эпизоды heldout не используются для настройки; изменения после просмотра фиксируются.",
+  "cases": [
+    {
+      "id": "terminal",
+      "description": "Потеряла чёрный рюкзак с оранжевой лисой на кармане, молнии серые.",
+      "expected_code": "M-001",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "semantic",
+      "description": "Жёлтая ёмкость, чтобы чай оставался горячим, с изображением гор и чёрной крышкой.",
+      "expected_code": "M-002",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "wallet",
+      "description": "Маленький зелёный кошелёк, вышита птица ласточка, есть карман для монет.",
+      "expected_code": "M-003",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "keys",
+      "description": "Три ключа на кольце, красная ленточка и маяк на брелоке.",
+      "expected_code": "M-004",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "headphones",
+      "description": "Белые беспроводные наушники, синий чехол с рыбкой кои.",
+      "expected_code": "M-005",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "umbrella",
+      "description": "Фиолетово-белый полосатый складной зонт, деревянная ручка.",
+      "expected_code": "M-006",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "unknown_date",
+      "description": "Синий рюкзак с белой полосой и жёлтой пуговицей.",
+      "expected_code": "M-009",
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "no_match",
+      "description": "Футляр от скрипки с наклейкой созвездия Ориона.",
+      "expected_code": null,
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "no_match_2",
+      "description": "Красный чемодан на четырёх колёсах с наклейкой вулкана.",
+      "expected_code": null,
+      "station_id": "1.134",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "heldout"
+    },
+    {
+      "id": "dev_lexical",
+      "description": "Серый рюкзак с квадратным передним карманом. Синтетический предмет из серии 11.",
+      "expected_code": "M-010",
+      "station_id": "9.115",
+      "lost_from": "2026-12-01",
+      "lost_to": "2026-12-01",
+      "split": "dev"
+    }
+  ]
+}

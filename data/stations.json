@@ -1,0 +1,4084 @@
+{
+  "source": "https://api.hh.ru/metro/1",
+  "retrieved_at": "2026-12-09T16:16:20.506761+00:00",
+  "coverage": "Снимок справочника HH API для Москвы, включая метро/МЦК/МЦД. Не оперативный реестр перевозчика; возможны пропуски и исторические записи. Число записей не является числом действующих станций метро.",
+  "stations": [
+    {
+      "id": "8.189",
+      "name": "Новокосино",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "8.88",
+      "name": "Новогиреево",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "8.107",
+      "name": "Перово",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "8.158",
+      "name": "Шоссе Энтузиастов",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "8.1",
+      "name": "Авиамоторная",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "8.112",
+      "name": "Площадь Ильича",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "8.78",
+      "name": "Марксистская",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "8.91",
+      "name": "Третьяковская",
+      "line_id": "8",
+      "line_name": "Калининская",
+      "line_color": "FFCD1C",
+      "order": 7,
+      "terminal": true
+    },
+    {
+      "id": "2.558",
+      "name": "Ховрино",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "2.674",
+      "name": "Беломорская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "2.125",
+      "name": "Речной вокзал",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "2.29",
+      "name": "Водный стадион",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "2.30",
+      "name": "Войковская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "2.133",
+      "name": "Сокол",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "2.12",
+      "name": "Аэропорт",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "2.34",
+      "name": "Динамо",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "2.19",
+      "name": "Белорусская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "2.80",
+      "name": "Маяковская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "2.122",
+      "name": "Тверская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "2.99",
+      "name": "Театральная",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "2.89",
+      "name": "Новокузнецкая",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "2.101",
+      "name": "Павелецкая",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "2.2",
+      "name": "Автозаводская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "2.512",
+      "name": "Технопарк",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "2.53",
+      "name": "Коломенская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "2.45",
+      "name": "Каширская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "2.42",
+      "name": "Кантемировская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "2.153",
+      "name": "Царицыно",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "2.96",
+      "name": "Орехово",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "2.38",
+      "name": "Домодедовская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "2.57",
+      "name": "Красногвардейская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "2.257",
+      "name": "Алма-Атинская",
+      "line_id": "2",
+      "line_name": "Замоскворецкая",
+      "line_color": "4FB04F",
+      "order": 23,
+      "terminal": true
+    },
+    {
+      "id": "6.81",
+      "name": "Медведково",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "6.13",
+      "name": "Бабушкинская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "6.129",
+      "name": "Свиблово",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "6.24",
+      "name": "Ботанический сад",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "6.27",
+      "name": "ВДНХ",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "6.8",
+      "name": "Алексеевская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "6.126",
+      "name": "Рижская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "6.120",
+      "name": "Проспект Мира",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "6.137",
+      "name": "Сухаревская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "6.144",
+      "name": "Тургеневская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "6.50",
+      "name": "Китай-город",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "6.90",
+      "name": "Третьяковская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "6.94",
+      "name": "Октябрьская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "6.157",
+      "name": "Шаболовская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "6.74",
+      "name": "Ленинский проспект",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "6.3",
+      "name": "Академическая",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "6.121",
+      "name": "Профсоюзная",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "6.92",
+      "name": "Новые Черемушки",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "6.41",
+      "name": "Калужская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "6.21",
+      "name": "Беляево",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "6.56",
+      "name": "Коньково",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "6.140",
+      "name": "Теплый Стан",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "6.164",
+      "name": "Ясенево",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "6.23",
+      "name": "Новоясеневская",
+      "line_id": "6",
+      "line_name": "Калужско-Рижская",
+      "line_color": "F07E24",
+      "order": 23,
+      "terminal": true
+    },
+    {
+      "id": "1.148",
+      "name": "Бульвар Рокоссовского",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "1.155",
+      "name": "Черкизовская",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "1.117",
+      "name": "Преображенская площадь",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "1.134",
+      "name": "Сокольники",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "1.60",
+      "name": "Красносельская",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "1.54",
+      "name": "Комсомольская",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "1.61",
+      "name": "Красные ворота",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "1.143",
+      "name": "Чистые пруды",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "1.66",
+      "name": "Лубянка",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "1.98",
+      "name": "Охотный ряд",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "1.4",
+      "name": "Библиотека им.Ленина",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "1.64",
+      "name": "Кропоткинская",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "1.103",
+      "name": "Парк культуры",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "1.152",
+      "name": "Фрунзенская",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "1.135",
+      "name": "Спортивная",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "1.165",
+      "name": "Воробьевы горы",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "1.149",
+      "name": "Университет",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "1.118",
+      "name": "Проспект Вернадского",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "1.162",
+      "name": "Юго-Западная",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "1.505",
+      "name": "Тропарево",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "1.513",
+      "name": "Румянцево",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "1.514",
+      "name": "Саларьево",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "1.678",
+      "name": "Филатов луг",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "1.679",
+      "name": "Прокшино",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "1.680",
+      "name": "Ольховая",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "1.681",
+      "name": "Новомосковская (Коммунарка)",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "1.919",
+      "name": "Потапово",
+      "line_id": "1",
+      "line_name": "Сокольническая",
+      "line_color": "E42313",
+      "order": 26,
+      "terminal": true
+    },
+    {
+      "id": "3.159",
+      "name": "Щелковская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "3.106",
+      "name": "Первомайская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "3.40",
+      "name": "Измайловская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "3.105",
+      "name": "Партизанская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "3.130",
+      "name": "Семеновская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "3.161",
+      "name": "Электрозаводская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "3.17",
+      "name": "Бауманская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "3.70",
+      "name": "Курская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "3.100",
+      "name": "Площадь Революции",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "3.5",
+      "name": "Арбатская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "3.131",
+      "name": "Смоленская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "3.47",
+      "name": "Киевская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "3.173",
+      "name": "Парк Победы",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "3.176",
+      "name": "Славянский бульвар",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "3.69",
+      "name": "Кунцевская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "3.84",
+      "name": "Молодежная",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "3.65",
+      "name": "Крылатское",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "3.174",
+      "name": "Строгино",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "3.181",
+      "name": "Мякинино",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "3.182",
+      "name": "Волоколамская",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "3.183",
+      "name": "Митино",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "3.463",
+      "name": "Пятницкое шоссе",
+      "line_id": "3",
+      "line_name": "Арбатско-Покровская",
+      "line_color": "0072BA",
+      "order": 21,
+      "terminal": true
+    },
+    {
+      "id": "4.471",
+      "name": "Кунцевская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "4.110",
+      "name": "Пионерская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "4.150",
+      "name": "Филевский парк",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "4.14",
+      "name": "Багратионовская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "4.151",
+      "name": "Фили",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "4.73",
+      "name": "Кутузовская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "4.136",
+      "name": "Студенческая",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "4.48",
+      "name": "Киевская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "4.132",
+      "name": "Смоленская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "4.11",
+      "name": "Арбатская",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "4.6",
+      "name": "Александровский сад",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "4.172",
+      "name": "Деловой центр (Выставочная)",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "4.179",
+      "name": "Москва-Сити",
+      "line_id": "4",
+      "line_name": "Филевская",
+      "line_color": "1EBCEF",
+      "order": 12,
+      "terminal": true
+    },
+    {
+      "id": "9.9",
+      "name": "Алтуфьево",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "9.22",
+      "name": "Бибирево",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "9.97",
+      "name": "Отрадное",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "9.28",
+      "name": "Владыкино",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "9.108",
+      "name": "Петровско-Разумовская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "9.141",
+      "name": "Тимирязевская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "9.35",
+      "name": "Дмитровская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "9.128",
+      "name": "Савёловская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "9.83",
+      "name": "Менделеевская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "9.154",
+      "name": "Цветной бульвар",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "9.123",
+      "name": "Чеховская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "9.7",
+      "name": "Боровицкая",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "9.115",
+      "name": "Полянка",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "9.37",
+      "name": "Серпуховская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "9.142",
+      "name": "Тульская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "9.85",
+      "name": "Нагатинская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "9.86",
+      "name": "Нагорная",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "9.87",
+      "name": "Нахимовский проспект",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "9.43",
+      "name": "Севастопольская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "9.156",
+      "name": "Чертановская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "9.163",
+      "name": "Южная",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "9.116",
+      "name": "Пражская",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "9.147",
+      "name": "Улица Академика Янгеля",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "9.10",
+      "name": "Аннино",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "9.170",
+      "name": "Бульвар Дмитрия Донского",
+      "line_id": "9",
+      "line_name": "Серпуховско-Тимирязевская",
+      "line_color": "ADACAC",
+      "order": 24,
+      "terminal": true
+    },
+    {
+      "id": "7.111",
+      "name": "Планерная",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "7.138",
+      "name": "Сходненская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "7.145",
+      "name": "Тушинская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "7.507",
+      "name": "Спартак",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "7.160",
+      "name": "Щукинская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "7.95",
+      "name": "Октябрьское поле",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "7.114",
+      "name": "Полежаевская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "7.18",
+      "name": "Беговая",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "7.146",
+      "name": "Улица 1905 года",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "7.16",
+      "name": "Баррикадная",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "7.124",
+      "name": "Пушкинская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "7.67",
+      "name": "Кузнецкий мост",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "7.51",
+      "name": "Китай-город",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "7.77",
+      "name": "Таганская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "7.62",
+      "name": "Пролетарская",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "7.31",
+      "name": "Волгоградский проспект",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "7.139",
+      "name": "Текстильщики",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "7.68",
+      "name": "Кузьминки",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "7.127",
+      "name": "Рязанский проспект",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "7.33",
+      "name": "Выхино",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "7.464",
+      "name": "Лермонтовский проспект",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "7.465",
+      "name": "Жулебино",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "7.508",
+      "name": "Котельники",
+      "line_id": "7",
+      "line_name": "Таганско-Краснопресненская",
+      "line_color": "943E90",
+      "order": 22,
+      "terminal": true
+    },
+    {
+      "id": "5.82",
+      "name": "Новослободская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 0,
+      "terminal": false
+    },
+    {
+      "id": "5.119",
+      "name": "Проспект Мира",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "5.55",
+      "name": "Комсомольская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "5.71",
+      "name": "Курская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "5.76",
+      "name": "Таганская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "5.102",
+      "name": "Павелецкая",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "5.36",
+      "name": "Добрынинская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "5.93",
+      "name": "Октябрьская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "5.104",
+      "name": "Парк культуры",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "5.49",
+      "name": "Киевская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "5.58",
+      "name": "Краснопресненская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "5.20",
+      "name": "Белорусская",
+      "line_id": "5",
+      "line_name": "Кольцевая",
+      "line_color": "915133",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "10.833",
+      "name": "Физтех",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "10.834",
+      "name": "Лианозово",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "10.835",
+      "name": "Яхромская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "10.597",
+      "name": "Селигерская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "10.598",
+      "name": "Верхние Лихоборы",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "10.596",
+      "name": "Окружная",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "10.548",
+      "name": "Петровско-Разумовская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "10.547",
+      "name": "Фонвизинская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "10.546",
+      "name": "Бутырская ",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "10.185",
+      "name": "Марьина Роща",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "10.184",
+      "name": "Достоевская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "10.177",
+      "name": "Трубная",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "10.175",
+      "name": "Сретенский бульвар",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "10.72",
+      "name": "Чкаловская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "10.113",
+      "name": "Римская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "10.63",
+      "name": "Крестьянская застава",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "10.39",
+      "name": "Дубровка",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "10.52",
+      "name": "Кожуховская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "10.109",
+      "name": "Печатники",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "10.32",
+      "name": "Волжская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "10.75",
+      "name": "Люблино",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "10.25",
+      "name": "Братиславская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "10.79",
+      "name": "Марьино",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "10.187",
+      "name": "Борисово",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "10.188",
+      "name": "Шипиловская",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "10.186",
+      "name": "Зябликово",
+      "line_id": "10",
+      "line_name": "Люблинско-Дмитровская",
+      "line_color": "BED12C",
+      "order": 25,
+      "terminal": true
+    },
+    {
+      "id": "11.46",
+      "name": "Каширская",
+      "line_id": "11",
+      "line_name": "Каховская",
+      "line_color": "88CDCF",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "11.26",
+      "name": "Варшавская",
+      "line_id": "11",
+      "line_name": "Каховская",
+      "line_color": "88CDCF",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "11.44",
+      "name": "Каховская",
+      "line_id": "11",
+      "line_name": "Каховская",
+      "line_color": "88CDCF",
+      "order": 2,
+      "terminal": true
+    },
+    {
+      "id": "12.167",
+      "name": "Бунинская аллея",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "12.168",
+      "name": "Улица Горчакова",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "12.169",
+      "name": "Бульвар Адмирала Ушакова",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "12.166",
+      "name": "Улица Скобелевская",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "12.171",
+      "name": "Улица Старокачаловская",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "12.466",
+      "name": "Лесопарковая",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "12.467",
+      "name": "Битцевский Парк",
+      "line_id": "12",
+      "line_name": "Бутовская",
+      "line_color": "BAC8E8",
+      "order": 6,
+      "terminal": true
+    },
+    {
+      "id": "133.468",
+      "name": "Деловой центр",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "133.885",
+      "name": "Пыхтино",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "133.470",
+      "name": "Парк Победы",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "133.555",
+      "name": "Минская",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "133.556",
+      "name": "Ломоносовский проспект",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "133.557",
+      "name": "Раменки",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "133.607",
+      "name": "Мичуринский проспект",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "133.608",
+      "name": "Озёрная",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "133.609",
+      "name": "Говорово",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "133.610",
+      "name": "Солнцево",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "133.611",
+      "name": "Боровское шоссе",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "133.612",
+      "name": "Новопеределкино",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "133.613",
+      "name": "Рассказовка",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "133.918",
+      "name": "Аэропорт Внуково",
+      "line_id": "133",
+      "line_name": "Солнцевская",
+      "line_color": "FFCD1C",
+      "order": 13,
+      "terminal": true
+    },
+    {
+      "id": "95.515",
+      "name": "Окружная",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 0,
+      "terminal": false
+    },
+    {
+      "id": "95.516",
+      "name": "Владыкино",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "95.517",
+      "name": "Ботанический сад",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "95.518",
+      "name": "Ростокино",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "95.519",
+      "name": "Белокаменная",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "95.520",
+      "name": "Бульвар Рокоссовского",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "95.521",
+      "name": "Локомотив",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "95.522",
+      "name": "Измайлово",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "95.523",
+      "name": "Соколиная Гора",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "95.524",
+      "name": "Шоссе Энтузиастов",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "95.525",
+      "name": "Андроновка",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "95.526",
+      "name": "Нижегородская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "95.527",
+      "name": "Новохохловская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "95.528",
+      "name": "Угрешская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "95.529",
+      "name": "Дубровка",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "95.530",
+      "name": "Автозаводская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "95.531",
+      "name": "ЗИЛ",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "95.532",
+      "name": "Верхние Котлы",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "95.533",
+      "name": "Крымская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "95.534",
+      "name": "Площадь Гагарина",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "95.535",
+      "name": "Лужники",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "95.536",
+      "name": "Кутузовская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "95.539",
+      "name": "Хорошево",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "95.540",
+      "name": "Зорге",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "95.541",
+      "name": "Панфиловская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "95.542",
+      "name": "Стрешнево",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "95.543",
+      "name": "Балтийская",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 26,
+      "terminal": false
+    },
+    {
+      "id": "95.544",
+      "name": "Коптево",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 27,
+      "terminal": false
+    },
+    {
+      "id": "95.545",
+      "name": "Лихоборы",
+      "line_id": "95",
+      "line_name": "МЦК",
+      "line_color": "CC4C6E",
+      "order": 28,
+      "terminal": false
+    },
+    {
+      "id": "97.813",
+      "name": "Мичуринский проспект",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 0,
+      "terminal": false
+    },
+    {
+      "id": "97.814",
+      "name": "Проспект Вернадского",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "97.815",
+      "name": "Новаторская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "97.816",
+      "name": "Воронцовская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "97.817",
+      "name": "Зюзино",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "97.818",
+      "name": "Каховская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "97.824",
+      "name": "Варшавская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "97.832",
+      "name": "Каширская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "97.831",
+      "name": "Кленовый бульвар",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "97.830",
+      "name": "Нагатинский Затон",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "97.829",
+      "name": "Печатники",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "97.828",
+      "name": "Текстильщики",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "97.827",
+      "name": "Нижегородская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "97.826",
+      "name": "Авиамоторная",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "97.825",
+      "name": "Лефортово",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "97.803",
+      "name": "Электрозаводская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "97.823",
+      "name": "Сокольники",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "97.822",
+      "name": "Рижская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "97.821",
+      "name": "Марьина Роща",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "97.685",
+      "name": "Савёловская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "97.599",
+      "name": "Петровский парк",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "97.600",
+      "name": "ЦСКА",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "97.601",
+      "name": "Хорошевская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "97.806",
+      "name": "Народное Ополчение",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "97.805",
+      "name": "Мнёвники",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "97.809",
+      "name": "Терехово",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "97.810",
+      "name": "Кунцевская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 26,
+      "terminal": false
+    },
+    {
+      "id": "97.811",
+      "name": "Давыдково",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 27,
+      "terminal": false
+    },
+    {
+      "id": "97.812",
+      "name": "Аминьевская",
+      "line_id": "97",
+      "line_name": "Большая кольцевая линия",
+      "line_color": "88CDCF",
+      "order": 28,
+      "terminal": false
+    },
+    {
+      "id": "98.675",
+      "name": "Косино",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "98.676",
+      "name": "Улица Дмитриевского",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "98.677",
+      "name": "Лухмановская",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "98.641",
+      "name": "Некрасовка",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "98.762",
+      "name": "Юго-Восточная",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "98.763",
+      "name": "Окская",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "98.764",
+      "name": "Стахановская",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "98.765",
+      "name": "Нижегородская",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "98.800",
+      "name": "Лефортово",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "98.802",
+      "name": "Электрозаводская",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "98.804",
+      "name": "Авиамоторная",
+      "line_id": "98",
+      "line_name": "Некрасовская",
+      "line_color": "CC0066",
+      "order": 10,
+      "terminal": true
+    },
+    {
+      "id": "131.687",
+      "name": "Лобня",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "131.688",
+      "name": "Шереметьевская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "131.689",
+      "name": "Хлебниково",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "131.690",
+      "name": "Водники",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "131.691",
+      "name": "Долгопрудная",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "131.692",
+      "name": "Новодачная",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "131.693",
+      "name": "Марк",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "131.694",
+      "name": "Лианозово",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "131.695",
+      "name": "Бескудниково",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "131.696",
+      "name": "Дегунино",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "131.697",
+      "name": "Окружная",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "131.698",
+      "name": "Тимирязевская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "131.699",
+      "name": "Савёловская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "131.700",
+      "name": "Белорусская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "131.701",
+      "name": "Беговая",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "131.702",
+      "name": "Тестовская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "131.703",
+      "name": "Фили",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "131.801",
+      "name": "Славянский бульвар",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "131.704",
+      "name": "Кунцевская",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "131.705",
+      "name": "Рабочий Посёлок",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "131.706",
+      "name": "Сетунь",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "131.707",
+      "name": "Немчиновка",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "131.708",
+      "name": "Сколково",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "131.709",
+      "name": "Баковка",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "131.710",
+      "name": "Одинцово",
+      "line_id": "131",
+      "line_name": "МЦД-1",
+      "line_color": "F5A528",
+      "order": 24,
+      "terminal": true
+    },
+    {
+      "id": "132.711",
+      "name": "Нахабино",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "132.712",
+      "name": "Аникеевка",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "132.713",
+      "name": "Опалиха",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "132.714",
+      "name": "Красногорская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "132.715",
+      "name": "Павшино",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "132.716",
+      "name": "Пенягино",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "132.717",
+      "name": "Волоколамская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "132.744",
+      "name": "Трикотажная",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "132.718",
+      "name": "Тушинская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "132.719",
+      "name": "Покровское-Стрешнево",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "132.720",
+      "name": "Стрешнево",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "132.721",
+      "name": "Красный Балтиец",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "132.722",
+      "name": "Гражданская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "132.723",
+      "name": "Дмитровская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "132.724",
+      "name": "Рижская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "132.725",
+      "name": "Площадь трёх вокзалов",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "132.726",
+      "name": "Курская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "132.727",
+      "name": "Москва Товарная",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "132.728",
+      "name": "Калитники",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "132.729",
+      "name": "Новохохловская",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "132.730",
+      "name": "Текстильщики",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "132.731",
+      "name": "Люблино",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "132.732",
+      "name": "Депо",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "132.733",
+      "name": "Перерва",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "132.807",
+      "name": "Курьяново",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "132.734",
+      "name": "Москворечье",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "132.735",
+      "name": "Царицыно",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 26,
+      "terminal": false
+    },
+    {
+      "id": "132.736",
+      "name": "Покровское",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 27,
+      "terminal": false
+    },
+    {
+      "id": "132.737",
+      "name": "Красный строитель",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 28,
+      "terminal": false
+    },
+    {
+      "id": "132.738",
+      "name": "Битца",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 29,
+      "terminal": false
+    },
+    {
+      "id": "132.739",
+      "name": "Бутово",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 30,
+      "terminal": false
+    },
+    {
+      "id": "132.740",
+      "name": "Щербинка",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 31,
+      "terminal": false
+    },
+    {
+      "id": "132.741",
+      "name": "Остафьево",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 32,
+      "terminal": false
+    },
+    {
+      "id": "132.742",
+      "name": "Силикатная",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 33,
+      "terminal": false
+    },
+    {
+      "id": "132.743",
+      "name": "Подольск",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 34,
+      "terminal": false
+    },
+    {
+      "id": "132.917",
+      "name": "Марьина Роща",
+      "line_id": "132",
+      "line_name": "МЦД-2",
+      "line_color": "E74683",
+      "order": 35,
+      "terminal": true
+    },
+    {
+      "id": "135.836",
+      "name": "Крюково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "135.837",
+      "name": "Малино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "135.838",
+      "name": "Фирсановская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "135.839",
+      "name": "Сходня",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "135.840",
+      "name": "Подрезково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "135.841",
+      "name": "Новоподрезково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "135.842",
+      "name": "Молжаниново",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "135.843",
+      "name": "Химки",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "135.844",
+      "name": "Левобережная",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "135.845",
+      "name": "Ховрино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "135.846",
+      "name": "Грачёвская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "135.847",
+      "name": "Моссельмаш",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "135.848",
+      "name": "Лихоборы",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "135.849",
+      "name": "Петровско-Разумовская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "135.850",
+      "name": "Останкино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "135.851",
+      "name": "Рижская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "135.852",
+      "name": "Митьково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "135.853",
+      "name": "Электрозаводская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 17,
+      "terminal": false
+    },
+    {
+      "id": "135.854",
+      "name": "Сортировочная",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "135.855",
+      "name": "Авиамоторная",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "135.856",
+      "name": "Андроновка",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "135.857",
+      "name": "Перово",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "135.858",
+      "name": "Плющево",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "135.859",
+      "name": "Вешняки",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "135.860",
+      "name": "Выхино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "135.861",
+      "name": "Косино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "135.862",
+      "name": "Ухтомская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 26,
+      "terminal": false
+    },
+    {
+      "id": "135.863",
+      "name": "Люберцы I",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 27,
+      "terminal": false
+    },
+    {
+      "id": "135.864",
+      "name": "Панки",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 28,
+      "terminal": false
+    },
+    {
+      "id": "135.865",
+      "name": "Томилино",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 29,
+      "terminal": false
+    },
+    {
+      "id": "135.866",
+      "name": "Красково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 30,
+      "terminal": false
+    },
+    {
+      "id": "135.867",
+      "name": "Малаховка",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 31,
+      "terminal": false
+    },
+    {
+      "id": "135.868",
+      "name": "Удельная",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 32,
+      "terminal": false
+    },
+    {
+      "id": "135.869",
+      "name": "Быково",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 33,
+      "terminal": false
+    },
+    {
+      "id": "135.870",
+      "name": "Ильинская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 34,
+      "terminal": false
+    },
+    {
+      "id": "135.871",
+      "name": "Отдых",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 35,
+      "terminal": false
+    },
+    {
+      "id": "135.872",
+      "name": "Кратово",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 36,
+      "terminal": false
+    },
+    {
+      "id": "135.873",
+      "name": "Есенинская",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 37,
+      "terminal": false
+    },
+    {
+      "id": "135.874",
+      "name": "Фабричная",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 38,
+      "terminal": false
+    },
+    {
+      "id": "135.875",
+      "name": "Раменское",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 39,
+      "terminal": false
+    },
+    {
+      "id": "135.876",
+      "name": "Ипподром",
+      "line_id": "135",
+      "line_name": "МЦД-3",
+      "line_color": "EA5B04",
+      "order": 40,
+      "terminal": true
+    },
+    {
+      "id": "136.877",
+      "name": "Железнодорожная",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "136.878",
+      "name": "Ольгино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "136.879",
+      "name": "Кучино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "136.880",
+      "name": "Салтыковская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "136.881",
+      "name": "Никольское",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "136.882",
+      "name": "Реутов",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "136.883",
+      "name": "Новогиреево",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "136.884",
+      "name": "Кусково",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "136.886",
+      "name": "Чухлинка",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "136.887",
+      "name": "Нижегородская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "136.888",
+      "name": "Серп и Молот",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 10,
+      "terminal": false
+    },
+    {
+      "id": "136.889",
+      "name": "Курская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 11,
+      "terminal": false
+    },
+    {
+      "id": "136.890",
+      "name": "Площадь трёх вокзалов",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 12,
+      "terminal": false
+    },
+    {
+      "id": "136.891",
+      "name": "Рижская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 13,
+      "terminal": false
+    },
+    {
+      "id": "136.892",
+      "name": "Марьина Роща",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 14,
+      "terminal": false
+    },
+    {
+      "id": "136.893",
+      "name": "Савёловская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 15,
+      "terminal": false
+    },
+    {
+      "id": "136.894",
+      "name": "Белорусская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 16,
+      "terminal": false
+    },
+    {
+      "id": "136.896",
+      "name": "Ермакова Роща",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 18,
+      "terminal": false
+    },
+    {
+      "id": "136.897",
+      "name": "Тестовская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 19,
+      "terminal": false
+    },
+    {
+      "id": "136.898",
+      "name": "Кутузовская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 20,
+      "terminal": false
+    },
+    {
+      "id": "136.899",
+      "name": "Поклонная",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 21,
+      "terminal": false
+    },
+    {
+      "id": "136.900",
+      "name": "Минская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 22,
+      "terminal": false
+    },
+    {
+      "id": "136.901",
+      "name": "Матвеевское",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 23,
+      "terminal": false
+    },
+    {
+      "id": "136.902",
+      "name": "Аминьевская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 24,
+      "terminal": false
+    },
+    {
+      "id": "136.903",
+      "name": "Очаково I",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 25,
+      "terminal": false
+    },
+    {
+      "id": "136.904",
+      "name": "Мещерская",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 26,
+      "terminal": false
+    },
+    {
+      "id": "136.905",
+      "name": "Солнечная",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 27,
+      "terminal": false
+    },
+    {
+      "id": "136.906",
+      "name": "Новопеределкино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 28,
+      "terminal": false
+    },
+    {
+      "id": "136.907",
+      "name": "Переделкино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 29,
+      "terminal": false
+    },
+    {
+      "id": "136.908",
+      "name": "Мичуринец",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 30,
+      "terminal": false
+    },
+    {
+      "id": "136.909",
+      "name": "Внуково",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 31,
+      "terminal": false
+    },
+    {
+      "id": "136.910",
+      "name": "Лесной Городок",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 32,
+      "terminal": false
+    },
+    {
+      "id": "136.911",
+      "name": "Толстопальцево",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 33,
+      "terminal": false
+    },
+    {
+      "id": "136.912",
+      "name": "Кокошкино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 34,
+      "terminal": false
+    },
+    {
+      "id": "136.913",
+      "name": "Санино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 35,
+      "terminal": false
+    },
+    {
+      "id": "136.914",
+      "name": "Крёкшино",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 36,
+      "terminal": false
+    },
+    {
+      "id": "136.915",
+      "name": "Победа",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 37,
+      "terminal": false
+    },
+    {
+      "id": "136.916",
+      "name": "Апрелевка",
+      "line_id": "136",
+      "line_name": "МЦД-4",
+      "line_color": "00CC66",
+      "order": 38,
+      "terminal": true
+    },
+    {
+      "id": "137.964",
+      "name": "ЗИЛ",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "137.963",
+      "name": "Крымская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "137.962",
+      "name": "Академическая",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "137.961",
+      "name": "Вавиловская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "137.921",
+      "name": "Новаторская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 4,
+      "terminal": false
+    },
+    {
+      "id": "137.920",
+      "name": "Университет дружбы народов",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 5,
+      "terminal": false
+    },
+    {
+      "id": "137.922",
+      "name": "Генерала Тюленева",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 6,
+      "terminal": false
+    },
+    {
+      "id": "137.923",
+      "name": "Тютчевская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 7,
+      "terminal": false
+    },
+    {
+      "id": "137.928",
+      "name": "Корниловская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 8,
+      "terminal": false
+    },
+    {
+      "id": "137.929",
+      "name": "Коммунарка",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 9,
+      "terminal": false
+    },
+    {
+      "id": "137.930",
+      "name": "Новомосковская",
+      "line_id": "137",
+      "line_name": "Троицкая",
+      "line_color": "03795F",
+      "order": 10,
+      "terminal": true
+    },
+    {
+      "id": "171.968",
+      "name": "Бульвар Генерала Карбышева",
+      "line_id": "171",
+      "line_name": " Рублёво-Архангельская",
+      "line_color": "646464",
+      "order": 0,
+      "terminal": true
+    },
+    {
+      "id": "171.970",
+      "name": "Народное Ополчение",
+      "line_id": "171",
+      "line_name": " Рублёво-Архангельская",
+      "line_color": "646464",
+      "order": 1,
+      "terminal": false
+    },
+    {
+      "id": "171.969",
+      "name": "Звенигородская",
+      "line_id": "171",
+      "line_name": " Рублёво-Архангельская",
+      "line_color": "646464",
+      "order": 2,
+      "terminal": false
+    },
+    {
+      "id": "171.971",
+      "name": "Шелепиха",
+      "line_id": "171",
+      "line_name": " Рублёво-Архангельская",
+      "line_color": "646464",
+      "order": 3,
+      "terminal": false
+    },
+    {
+      "id": "171.972",
+      "name": "Деловой центр",
+      "line_id": "171",
+      "line_name": " Рублёво-Архангельская",
+      "line_color": "646464",
+      "order": 4,
+      "terminal": true
+    }
+  ]
+}

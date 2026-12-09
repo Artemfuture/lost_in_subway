@@ -1,0 +1,29 @@
+{
+  "name": "lost-in-subway-frontends",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build:passenger": "tsc --noEmit && vite build --mode passenger",
+    "build:staff": "tsc --noEmit && vite build --mode staff",
+    "build": "npm run build:passenger && npm run build:staff"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.12",
+    "@astryxdesign/theme-neutral": "^0.7.12",
+    "@heroicons/react": "^2.2.0",
+    "@stylexjs/stylex": "^0.19.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "0.7.12",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prettier": "^3.10.2",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0"
+  }
+}

@@ -1,0 +1,107 @@
+name: lost-subway
+x-backend: &backend
+  image: lost-subway-backend:dev
+  build: ./backend
+  environment: &env
+    DATABASE_URL: postgresql+psycopg://metro:${DB_PASSWORD:?Run prepare.ps1 first}@db:5432/metro
+    TEST_DATABASE_URL: postgresql+psycopg://metro:${DB_PASSWORD}@db:5432/metro_test
+    BROKER_URL: amqp://metro:${BROKER_PASSWORD:?Run prepare.ps1 first}@broker:5672//
+    OPENSEARCH_URL: http://search:9200
+    MODEL_NAME: intfloat/multilingual-e5-small
+    MODEL_REVISION: ${MODEL_REVISION:-main}
+    MODEL_CACHE: /models
+    DATA_DIR: /data
+    DEMO_PASSWORD: ${DEMO_PASSWORD:?Run prepare.ps1 first}
+    ALLOWED_ORIGINS: '["http://localhost:18090","http://127.0.0.1:18090","http://localhost:18091","http://127.0.0.1:18091","http://localhost:18092","http://127.0.0.1:18092"]'
+  volumes:
+    - models:/models
+    - ./data:/data:ro
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: metro
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: metro
+    volumes:
+      - postgres:/var/lib/postgresql/data
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/test-db.sql:ro
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U metro -d metro]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  broker:
+    image: rabbitmq:4-alpine
+    environment:
+      RABBITMQ_DEFAULT_USER: metro
+      RABBITMQ_DEFAULT_PASS: ${BROKER_PASSWORD}
+    volumes:
+      - rabbit:/var/lib/rabbitmq
+    healthcheck:
+      test: [CMD, rabbitmq-diagnostics, -q, ping]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  search:
+    image: opensearchproject/opensearch:2.19.1
+    environment:
+      discovery.type: single-node
+      bootstrap.memory_lock: 'false'
+      OPENSEARCH_JAVA_OPTS: -Xms256m -Xmx256m
+      DISABLE_INSTALL_DEMO_CONFIG: 'true'
+      DISABLE_SECURITY_PLUGIN: 'true'
+    volumes:
+      - search:/usr/share/opensearch/data
+    healthcheck:
+      test: [CMD-SHELL, 'curl -fsS http://localhost:9200/_cluster/health > /dev/null']
+      interval: 10s
+      timeout: 5s
+      retries: 40
+  init:
+    <<: *backend
+    command: sh -c 'alembic upgrade head && python -m app.seed'
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *backend
+    ports: ['127.0.0.1:18092:8000']
+    depends_on:
+      init: {condition: service_completed_successfully}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 20
+  worker:
+    <<: *backend
+    command: celery -A app.tasks:celery worker --loglevel=INFO --pool=solo --concurrency=1
+    depends_on:
+      init: {condition: service_completed_successfully}
+      broker: {condition: service_healthy}
+      search: {condition: service_healthy}
+  dispatcher:
+    <<: *backend
+    command: python -m app.dispatcher
+    depends_on:
+      init: {condition: service_completed_successfully}
+      broker: {condition: service_healthy}
+  passenger:
+    build:
+      context: ./frontend
+      args: {PORTAL: passenger}
+    ports: ['127.0.0.1:18090:80']
+    depends_on:
+      api: {condition: service_healthy}
+  staff:
+    build:
+      context: ./frontend
+      args: {PORTAL: staff}
+    ports: ['127.0.0.1:18091:80']
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  postgres:
+  rabbit:
+  search:
+  models:
