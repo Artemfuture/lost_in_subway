@@ -4,6 +4,7 @@ import uuid
 from datetime import date
 
 import pytest
+
 from app.search import Search
 
 

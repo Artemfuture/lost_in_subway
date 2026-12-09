@@ -1,9 +1,10 @@
 import uuid
 
+from sqlalchemy import select
+
 from app.db import SessionLocal
 from app.models import Candidate, LostRequest
 from app.tasks import process_item, process_request
-from sqlalchemy import select
 
 
 class FakeSearch:
