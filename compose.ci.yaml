@@ -1,0 +1,9 @@
+# Ephemeral GitHub runner: preinstalled software fills over 90% of its disk.
+# Keep disk safeguards enabled, expressed as minimum free space for this tiny corpus.
+# Production and local runs retain the default percentage-based thresholds.
+services:
+  search:
+    environment:
+      cluster.routing.allocation.disk.watermark.low: 3gb
+      cluster.routing.allocation.disk.watermark.high: 2gb
+      cluster.routing.allocation.disk.watermark.flood_stage: 1gb

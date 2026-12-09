@@ -16,3 +16,11 @@
 Качество на авторском синтетическом наборе:7/7 положительных в первых5 у lexical и hybrid,2/2 отрицательных пусты. Преимущество embeddings и качество на реальных обращениях не установлены. Локальный профиль одного финального запуска:650,7МБ peakRSS процесса оценки,10,48с загрузка модели из кэша,268,29мс медиана retrieval. Это не latency всего пользовательского процесса и не SLA.
 
 CI выполняет сборки, миграции, автоматические проверки, HTTP и браузерные сценарии: [GitHub Actions](https://github.com/Artemfuture/lost_in_subway/actions). Историю прогонов следует смотреть по конкретному commit SHA.
+## Окружение CI
+
+GitHub runners can have over 90% of their disk occupied by preinstalled tools and
+the demo images. The first run failed three OpenSearch integration tests because
+the default high disk watermark blocked new indices despite 6.6 GB still free.
+Only CI applies `compose.ci.yaml`: low/high/flood thresholds reserve 3/2/1 GB of
+free disk, keeping disk protection enabled. Local and production settings are
+not changed. All integration tests continue to run against real OpenSearch.
