@@ -95,8 +95,6 @@ docker compose run --rm --no-deps worker python -m app.evaluate
 
 Frontend: `cd frontend`, затем `npm ci`, `npm run build`. Получаются две независимые сборки в `dist/passenger` и `dist/staff`. Браузерная проверка: `python scripts/browser_smoke.py` при установленном Playwright и Chromium/Edge.
 
-Сценарий показа — [docs/demo.md](docs/demo.md), фактические проверки — [docs/verification.md](docs/verification.md), план — [docs/implementation-plan.md](docs/implementation-plan.md).
-
 ## Интерфейсы
 
 Кабинет пассажира:

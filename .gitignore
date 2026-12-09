@@ -11,3 +11,8 @@ test-results/
 *.log
 *.pdf
 *.docx
+AGENTS.md
+**/AGENTS.md
+/docs/demo.md
+/docs/implementation-plan.md
+/docs/verification.md
